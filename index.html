@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let sub1 = parseInt(prompt("Enter marks for Comp:"));
+let sub2 = parseInt(prompt("Enter marks for Math:"));
+let sub3 = parseInt(prompt("Enter marks for Science:"));
+
+
+let totalMarks = 300; 
+let obtainedMarks = sub1 + sub2 + sub3;
+let percentage = document.write(obtainedMarks / totalMarks*100) ;
+
+
+let grade;
+
+if (percentage>= 90) {
+ document.write("A+");
+} else if (percentage >= 80) 
+{
+    document.write ("A");
+} else if (percentage >= 70)
+ {
+  document.write("B");
+} else if (percentage >= 60) 
+{
+    document.write ("C");
+} else if (percentage>= 50)
+ {
+    document.write ("D");
+} else (percentage <= 50)
+{
+    document.write ("Fail");
+}
+
+
+
+    </script>
+</body>
+</html>
